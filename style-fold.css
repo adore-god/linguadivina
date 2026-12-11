@@ -160,26 +160,7 @@ body{
 
 blockquote::after {
 
-  content: "";
-
-  display: block;
-
-  background-image: url('https://linguadivina.uk/images/book-logo-comp-gavel-comp.png');
-
-  background-repeat: no-repeat;
-
-  background-size: contain;
-
-  width: 190px;  
-
-  height: 146px;
-
-  position: relative;
-
-  z-index:2000;
-
-  margin: 1em auto 0;
-
+  
 }
 
 
