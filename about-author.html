@@ -53,6 +53,31 @@
       "@id": "https://linguadivina.uk/"
     },
     {
+      "@type": "Organization",
+      "@id": "https://thebibleplot.com/#org",
+      "name": "The Bible Plot",
+      "url": "https://thebibleplot.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://linguadivina.uk/images/tbp-logo.webp",
+        "width": 200,
+        "height": 200
+      },
+      "description": "Plain-English Bible course by HNNH, working through the biblical narrative lesson by lesson.",
+      "founder": {
+        "@id": "https://linguadivina.uk/about-author.html#person"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://thebibleplot.com/",
+      "url": "https://thebibleplot.com/",
+      "name": "The Bible Plot",
+      "publisher": {
+        "@id": "https://thebibleplot.com/#org"
+      }
+    },
+    {
       "@type": "ProfilePage",
       "@id": "https://linguadivina.uk/about-author.html#webpage",
       "url": "https://linguadivina.uk/about-author.html",
@@ -82,12 +107,20 @@
       "sameAs": [
           "https://amazon.com/author/hnnhbible"
         ],
-      "worksFor": {
-        "@type": "Organization",
-        "@id": "https://linguadivina.uk/#org",
-        "name": "Lingua Divina",
-        "url": "https://linguadivina.uk/"
-      }
+      "worksFor": [
+        {
+          "@type": "Organization",
+          "@id": "https://linguadivina.uk/#org",
+          "name": "Lingua Divina",
+          "url": "https://linguadivina.uk/"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://thebibleplot.com/#org",
+          "name": "The Bible Plot",
+          "url": "https://thebibleplot.com/"
+        }
+      ]
     },
     {
       "@type": "CreativeWork",
@@ -124,8 +157,8 @@
     <a href="https://www.amazon.com/dp/B0HVJRVZ6C" target="_blank" rel="noopener noreferrer">
       <img class="cover" src="https://linguadivina.uk/images/book-cover.jpeg" alt="The Bible Plot" width="696" height="1043">
     </a>
-    <p>Available on Amazon</p>
-    <a class="button" href="https://www.amazon.com/author/hnnhbible" target="_blank" rel="noopener noreferrer">View Author Profile</a>
+    <p><a href="https://www.amazon.com/dp/B0HVJRVZ6C" target="_blank" rel="noopener noreferrer">Available on Amazon</a></p>
+    <a class="button" href="https://www.amazon.com/author/hnnhbible" target="_blank" rel="noopener noreferrer">View Amazon Author Profile</a>
   </div>
 
   <h1>Author Background</h1>
@@ -157,13 +190,13 @@
   <h2>Commitment to Textual Precision</h2>
   <p>Every interpretation on this site is traceable to a specific passage, a specific Hebrew or Greek lexical entry, or a specific structural pattern within the Genesis creation sequence. The analysis does not require the reader to adopt any prior position. The connections visible in the text are stated plainly, with the source passages cited, so that the reader can verify them directly against the biblical text and the concordance.</p>
 
-  <h2>Connect &amp; Explore</h2>
+  <h2 class="connect">Connect &amp; Explore</h2>
   <ul class="links">
-    <li><a href="https://linktr.ee/hnnhh" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'linktree_click');">Linktree</a></li>
-    <li><a href="https://www.amazon.com/dp/B0HVJRVZ6C" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'amazon_series_click');">Amazon</a></li>
-    <li><a href="https://amazon.com/author/hnnhbible" onclick="gtag('event', 'amazon_author_click');">Amazon Author</a></li>
     <li><a href="https://linguadivina.uk">Lingua Divina</a></li>
     <li><a href="https://thebibleplot.com">The Bible Plot</a></li>
+    <li><a href="https://www.amazon.com/dp/B0HVJRVZ6C" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'amazon_series_click');">Amazon</a></li>
+    <li><a href="https://amazon.com/author/hnnhbible" onclick="gtag('event', 'amazon_author_click');">Amazon Author</a></li>
+    <li><a href="https://linktr.ee/hnnhh" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'linktree_click');">Linktree</a></li>
     <li><a href="https://disqus.com/by/linguadivina/" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'disqus_click');">Disqus</a></li>
   </ul>
 </main>
