@@ -2,9 +2,9 @@
 
 :root, :root.light {
 
-  --text: #151415;                 /* near-black with a navy undertone, softer than pure black */
+  --text: #000000;                 /* near-black with a navy undertone, softer than pure black */
 
-  --dark-navy: #302F30;            /* deep navy — h1, blockquote, code & card backgrounds */
+  --dark-navy: #000000;            /* deep navy — h1, blockquote, code & card backgrounds */
 
   --bright-navy: #2b4fd6;          /* vivid navy-blue — hover states & accents */
 
@@ -22,7 +22,7 @@
 
   --text-dim-on-dark: #cdb8ef;     /* light violet for visited links on dark-navy surfaces */
 
-  --white: #F2F2F2;                /* page background — soft, cool-toned white */
+  --white: #FFFFFF;                /* page background — soft, cool-toned white */
 
   --grey-bg: #C5C4C5;              /* pale navy-tinted grey for boxes */
 
