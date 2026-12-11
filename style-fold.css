@@ -455,7 +455,7 @@ h2:nth-of-type(even) {
 
 h2:nth-of-type(odd) {
 
-  text-align: right;
+  text-align: left;
 
   margin-right:0 !important;
 
@@ -477,7 +477,7 @@ h3:nth-of-type(even) {
 
 h3:nth-of-type(odd) {
 
-  text-align: right;
+  text-align: left;
 
   margin-right:0 !important;
 
