@@ -122,6 +122,18 @@ blockquote small {
   color: var(--muted);
 }
 
+/* Two websites intro */
+.site {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.site a { flex: 0 0 56px; }
+.site img { display: block; width: 100%; height: auto; }
+.site p { margin: 0; text-align: left; }
+
 /* Connect & Explore: centred plain links with dot separators */
 .connect { text-align: center; }
 
