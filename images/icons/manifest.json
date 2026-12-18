@@ -1,6 +1,12 @@
 {
- "name": "App",
- "icons": [
+  "name": "Lingua Divina",
+  "short_name": "Lingua",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
   {
    "src": "\/android-icon-36x36.png",
    "sizes": "36x36",
